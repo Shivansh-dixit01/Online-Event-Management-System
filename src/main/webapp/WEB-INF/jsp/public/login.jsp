@@ -7,7 +7,7 @@
     <div class="col-md-6 col-lg-5">
         <div class="card border-0 shadow-sm">
             <div class="card-body p-4">
-                <h1 class="h4 fw-bold mb-1">Sign In to EventFlow</h1>
+                <h1 class="h4 fw-bold mb-1">Sign In to JavaTitans</h1>
                 <p class="text-muted small mb-4">Access your Admin, Organizer, or Attendee workspace</p>
 
                 <form method="post" action="${pageContext.request.contextPath}/login" class="needs-validation" novalidate>

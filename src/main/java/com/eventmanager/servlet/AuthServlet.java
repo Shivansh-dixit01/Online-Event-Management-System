@@ -104,7 +104,7 @@ public class AuthServlet extends BaseServlet {
             HttpSession session = req.getSession(true);
             session.setAttribute("currentUser", created);
             CsrfTokenUtil.getOrCreateToken(session);
-            setFlashSuccess(req, "Welcome to EventFlow, " + created.getFullName() + "! Your attendee account is ready.");
+            setFlashSuccess(req, "Welcome to JavaTitans, " + created.getFullName() + "! Your attendee account is ready.");
             redirect(req, resp, created.getRole().getDashboardPath());
         } catch (AppException ex) {
             req.setAttribute("error", ex.getMessage());

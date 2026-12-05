@@ -85,6 +85,18 @@ class AuthAndUserServiceTest {
                 authService.registerAttendee("Test", "test@example.com", "Pass@1234", null, AgeBand.NOT_PROVIDED));
     }
 
+    @Test
+    void legacySiteNameDisplaysJavaTitans() {
+        SettingService settingService = new SettingService(settingDao, new InMemoryActivityDao());
+
+        settingDao.upsert(new SystemSetting("site_name", "EventFlow — Online Event Manager", "Legacy name"));
+        assertEquals("JavaTitans", settingService.getSiteName());
+        assertEquals("JavaTitans", settingService.getSettingsMap().get("site_name"));
+
+        settingDao.upsert(new SystemSetting("site_name", "EventFlow ÔÇö Online Event Manager", "Legacy name"));
+        assertEquals("JavaTitans", settingService.getSiteName());
+    }
+
     private User dummyAdmin() {
         User u = new User();
         u.setId(999L);

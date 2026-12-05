@@ -1,4 +1,4 @@
-# Online Event Management System (EventFlow)
+# JavaTitans
 
 A full-stack Java 17 web application built with **Jakarta Servlets 6.0**, **JSP/JSTL 3.0**, **Bootstrap 5.3**, **Chart.js**, and direct **MySQL 8.0 JDBC** persistence (using `PreparedStatement`, explicit DAO interfaces, and ACID transactions).
 

@@ -50,7 +50,7 @@ public class SecurityHeadersFilter implements Filter {
                                 registry.getDashboardService().countUnreadNotifications(currentUser.getId()));
                     }
                 } catch (Exception ignored) {
-                    req.setAttribute("siteName", "EventFlow — Online Event Manager");
+                    req.setAttribute("siteName", "JavaTitans");
                 }
             }
         }

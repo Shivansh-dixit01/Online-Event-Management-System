@@ -13,6 +13,9 @@ import java.util.List;
 import java.util.Map;
 
 public class SettingService {
+    private static final String SITE_NAME = "JavaTitans";
+    private static final String LEGACY_SITE_NAME = "EventFlow — Online Event Manager";
+
     private final SettingDao settingDao;
     private final ActivityDao activityDao;
 
@@ -28,13 +31,13 @@ public class SettingService {
     public Map<String, String> getSettingsMap() {
         Map<String, String> map = new LinkedHashMap<>();
         for (SystemSetting s : settingDao.findAll()) {
-            map.put(s.getKey(), s.getValue());
+            map.put(s.getKey(), "site_name".equals(s.getKey()) ? displaySiteName(s.getValue()) : s.getValue());
         }
         return map;
     }
 
     public String getSiteName() {
-        return getValue("site_name", "EventFlow — Online Event Manager");
+        return displaySiteName(getValue("site_name", SITE_NAME));
     }
 
     public int getMaxTicketsPerOrder() {
@@ -58,7 +61,7 @@ public class SettingService {
     }
 
     public void updateSettings(User admin, Map<String, String> updates) {
-        String siteName = updates.getOrDefault("site_name", "EventFlow — Online Event Manager").trim();
+        String siteName = updates.getOrDefault("site_name", SITE_NAME).trim();
         if (siteName.isEmpty() || siteName.length() > 120) {
             throw new ValidationException("Site name must be between 1 and 120 characters.");
         }
@@ -102,6 +105,14 @@ public class SettingService {
 
     private String getValue(String key, String fallback) {
         return settingDao.findByKey(key).map(SystemSetting::getValue).orElse(fallback);
+    }
+
+    private String displaySiteName(String siteName) {
+        if (siteName == null) {
+            return SITE_NAME;
+        }
+        String normalized = siteName.replace("ÔÇö", "—");
+        return LEGACY_SITE_NAME.equals(normalized) ? SITE_NAME : siteName;
     }
 
     private int parseIntOrDefault(String raw, int fallback, int min, int max) {

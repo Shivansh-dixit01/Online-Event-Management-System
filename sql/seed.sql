@@ -33,7 +33,7 @@ INSERT INTO users (id, full_name, email, password_hash, role, status, city, age_
 
 -- 2. System Settings
 INSERT INTO system_settings (setting_key, setting_value, description, updated_by) VALUES
-('site_name', 'EventFlow — Online Event Manager', 'Platform display title shown in navigation and headers', 1),
+('site_name', 'JavaTitans', 'Platform display title shown in navigation and headers', 1),
 ('max_tickets_per_order', '6', 'Maximum number of tickets an attendee can purchase in a single order', 1),
 ('allow_public_registration', 'true', 'Allow new attendees to create accounts via public self-registration', 1),
 ('auto_promote_waitlist', 'true', 'Automatically promote eligible waitlisted attendees when tickets are cancelled', 1),
@@ -119,7 +119,7 @@ INSERT INTO waitlist_entries (id, event_id, ticket_type_id, attendee_id, request
 INSERT INTO notifications (user_id, event_id, sender_id, category, title, message, is_read) VALUES
 (2, 1, 1, 'APPROVAL', 'Event Approved: Java & Cloud Engineering Summit 2027', 'Your event has been approved by the Administrator and is now live for attendees.', FALSE),
 (2, 6, 1, 'APPROVAL', 'Event Needs Revision: Unverified Pop-Up Expo', 'Rejected: Please confirm a finalized venue address before resubmitting.', FALSE),
-(4, 1, 2, 'ANNOUNCEMENT', 'Welcome to Java & Cloud Engineering Summit 2027!', 'Doors open at 09:00 AM. Bring a photo ID and your EventFlow ticket code.', FALSE),
+(4, 1, 2, 'ANNOUNCEMENT', 'Welcome to Java & Cloud Engineering Summit 2027!', 'Doors open at 09:00 AM. Bring a photo ID and your JavaTitans ticket code.', FALSE),
 (4, 2, NULL, 'WAITLIST', 'Waitlist Joined: Design Systems & Product Craft Workshop', 'You are currently #1 in queue for Hands-On Workshop Seat. You will be automatically notified if a spot opens.', FALSE),
 (5, 2, 2, 'PURCHASE', 'Ticket Confirmed: TKT-2026-1003', 'Your demo checkout (DEMO-PAY-9003) for 2x Hands-On Workshop Seat is confirmed.', TRUE);
 

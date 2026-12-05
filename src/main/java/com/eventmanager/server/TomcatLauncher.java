@@ -41,7 +41,7 @@ public class TomcatLauncher {
         ctx.setResources(resources);
 
         System.out.println("============================================================");
-        System.out.println(" Online Event Management System (Apache Tomcat 10.1)");
+        System.out.println(" JavaTitans (Apache Tomcat 10.1)");
         System.out.println(" URL: http://localhost:" + port + (contextPath.isEmpty() ? "/" : contextPath));
         System.out.println(" DB : " + config.getDbUrl());
         System.out.println("============================================================");
