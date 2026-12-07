@@ -65,3 +65,43 @@
 .table > :not(caption) > * > * {
     vertical-align: middle;
 }
+
+.event-card {
+    overflow: hidden;
+}
+
+.event-card-banner {
+    height: 110px;
+    background: linear-gradient(
+        135deg,
+        #4338ca 0%,
+        #6366f1 45%,
+        #38bdf8 100%
+    );
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px;
+    overflow: hidden;
+}
+
+.event-card-banner::after {
+    content: "";
+    position: absolute;
+    top: -50px;
+    right: -30px;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.22) 0%,
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.event-card-banner .badge {
+    position: relative;
+    z-index: 1;
+}
