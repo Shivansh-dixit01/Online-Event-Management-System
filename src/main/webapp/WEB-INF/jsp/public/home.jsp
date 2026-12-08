@@ -7,9 +7,11 @@
 <section class="hero-panel p-4 p-md-5 mb-4 shadow-sm">
     <div class="row align-items-center g-4">
         <div class="col-lg-8">
-            <span class="badge bg-warning text-dark mb-3 px-3 py-2">
-                <i class="bi bi-lightning-charge-fill me-1"></i>Jakarta Servlets &bull; JSP/JSTL &bull; MySQL JDBC
-            </span>
+           
+<span class="badge rounded-pill bg-warning text-dark mb-3 px-3 py-2">
+    <i class="bi bi-stars me-1"></i>Live Events &bull; Instant Passes &bull; Smart Waitlists
+</span>
+
             <h1 class="display-6 fw-bold mb-3">Plan, Approve, and Attend Events in One Unified Platform</h1>
             <p class="lead opacity-75 mb-4">
                 Organizers craft events and ticket tiers, Administrators govern approvals and live system health,
