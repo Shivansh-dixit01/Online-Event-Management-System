@@ -1,0 +1,118 @@
+:root {
+    --brand-primary: #1e293b;
+    --brand-accent: #4f46e5;
+    --surface-bg: #f8fafc;
+}
+
+.bg-brand {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #312e81 100%);
+}
+
+.bg-surface {
+    background-color: var(--surface-bg);
+}
+
+.brand-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #fbbf24;
+}
+
+.hero-panel {
+    background:
+        radial-gradient(circle at top right, rgba(99, 102, 241, 0.35), transparent 55%),
+        radial-gradient(circle at bottom left, rgba(56, 189, 248, 0.2), transparent 50%),
+        linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4338ca 100%);
+    border-radius: 1.25rem;
+    color: #ffffff;
+}
+
+.hero-snapshot {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 1rem;
+}
+
+.stat-card {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 0.85rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.08);
+}
+
+.event-card {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 0.9rem;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.1);
+}
+
+.ticket-pass-box {
+    border: 2px dashed #4f46e5;
+    border-radius: 0.85rem;
+    background: #eef2ff;
+}
+
+.chart-container {
+    position: relative;
+    height: 270px;
+}
+
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+.event-card {
+    overflow: hidden;
+}
+
+.event-card-banner {
+    height: 110px;
+    background: linear-gradient(
+        135deg,
+        #4338ca 0%,
+        #6366f1 45%,
+        #38bdf8 100%
+    );
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px;
+    overflow: hidden;
+}
+
+.event-card-banner::after {
+    content: "";
+    position: absolute;
+    top: -50px;
+    right: -30px;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.22) 0%,
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.event-card-banner .badge {
+    position: relative;
+    z-index: 1;
+}

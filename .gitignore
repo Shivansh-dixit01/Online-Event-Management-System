@@ -1,0 +1,27 @@
+# Build outputs
+target/
+*.war
+*.jar
+*.class
+
+# Local environment & secrets (never commit real DB credentials)
+.env
+.env.local
+config.local.properties
+*.local.properties
+
+# Logs & temporary files
+logs/
+*.log
+tomcat.*/
+work/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
