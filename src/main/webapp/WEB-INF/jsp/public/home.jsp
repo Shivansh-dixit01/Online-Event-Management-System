@@ -15,6 +15,7 @@
                 Organizers craft events and ticket tiers, Administrators govern approvals and live system health,
                 and Attendees discover events, purchase demo tickets, and join smart waitlists.
             </p>
+<<<<<<< HEAD
             <form method="get" action="${pageContext.request.contextPath}/events" class="mb-3" role="search">
                 <div class="input-group" style="max-width: 520px;">
                     <span class="input-group-text bg-white border-0 text-muted">
@@ -28,6 +29,8 @@
                     </button>
                 </div>
             </form>
+=======
+>>>>>>> 84f5d6b6c3375901e3bef298e94fd7587a3455e1
             <div class="d-flex flex-wrap gap-2">
                 <a href="${pageContext.request.contextPath}/events" class="btn btn-warning text-dark fw-semibold px-4">
                     <i class="bi bi-search me-1"></i>Explore Approved Events
@@ -51,7 +54,11 @@
             </div>
         </div>
         <div class="col-lg-4">
+<<<<<<< HEAD
             <div class="hero-snapshot p-3 p-md-4">
+=======
+            <div class="bg-white bg-opacity-10 rounded-4 p-3 p-md-4 border border-white border-opacity-25">
+>>>>>>> 84f5d6b6c3375901e3bef298e94fd7587a3455e1
                 <div class="small text-uppercase tracking-wide opacity-75 mb-3">Live Platform Snapshot</div>
                 <div class="row g-3 text-center">
                     <div class="col-6">

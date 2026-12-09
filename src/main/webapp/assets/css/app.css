@@ -24,6 +24,7 @@
 }
 
 .hero-panel {
+<<<<<<< HEAD
     background:
         radial-gradient(circle at top right, rgba(99, 102, 241, 0.35), transparent 55%),
         radial-gradient(circle at bottom left, rgba(56, 189, 248, 0.2), transparent 50%),
@@ -38,6 +39,11 @@
     -webkit-backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.2);
     border-radius: 1rem;
+=======
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4338ca 100%);
+    border-radius: 1rem;
+    color: #ffffff;
+>>>>>>> 84f5d6b6c3375901e3bef298e94fd7587a3455e1
 }
 
 .stat-card {
